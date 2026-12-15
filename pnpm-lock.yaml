@@ -27,6 +27,7 @@ overrides:
   glob: '>=14.0.6'
   tar: '>=8.0.0'
   cross-spawn: '>=7.1.1'
+  css-what: '>=8.1.0'
 
 importers:
 
@@ -1497,9 +1498,9 @@ packages:
   css-select@6.0.0:
     resolution: {integrity: sha512-rZZVSLle8v0+EY8QAkDWrKhpgt6SA5OtHsgBnsj6ZaLb5dmDVOWUDtQitd9ydxxvEjhewNudS6eTVU7uOyzvXw==}
 
-  css-what@7.0.0:
-    resolution: {integrity: sha512-wD5oz5xibMOPHzy13CyGmogB3phdvcDaB5t0W/Nr5Z2O/agcB8YwOz6e2Lsp10pNDzBoDO9nVa3RGs/2BttpHQ==}
-    engines: {node: '>= 6'}
+  css-what@8.1.0:
+    resolution: {integrity: sha512-P7VMq265N8+Qgb8o6dPpyGgq4oPa8kLaLKOadQva5Tk+JwPALXRh9TIqN3U4moxXJIUFrMFbgqg9D54FuWpGgQ==}
+    engines: {node: '>=20.19.0'}
 
   custom-event@1.0.1:
     resolution: {integrity: sha512-GAj5FOq0Hd+RsCGVJxZuKaIDXDf3h6GQoNEjFgbLLI/trgtavwUbSnZ5pVfg27DVCaWjIohryS0JFwIJyT2cMg==}
@@ -3980,7 +3981,7 @@ snapshots:
   beasties@0.4.1:
     dependencies:
       css-select: 6.0.0
-      css-what: 7.0.0
+      css-what: 8.1.0
       dom-serializer: 2.0.0
       domhandler: 5.0.3
       htmlparser2: 10.1.0
@@ -4147,12 +4148,12 @@ snapshots:
   css-select@6.0.0:
     dependencies:
       boolbase: 1.0.0
-      css-what: 7.0.0
+      css-what: 8.1.0
       domhandler: 5.0.3
       domutils: 3.2.2
       nth-check: 2.1.1
 
-  css-what@7.0.0: {}
+  css-what@8.1.0: {}
 
   custom-event@1.0.1: {}
 
